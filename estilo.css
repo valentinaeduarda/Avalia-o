@@ -1,0 +1,54 @@
+body {
+    background-color: #bff5a9;
+    font-family: Arial, sans-serif;
+}
+
+.cartao {
+    background-color: #bff5a9(223, 240, 176);
+    max-width: 450px;
+    margin: 50px auto;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+h1 {
+    text-align: center;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    box-sizing: border-box;
+    border: 1px solid #fdaec8;
+    border-radius: 5px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background-color: #fd7ba2;
+    color: #bff5a9;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #fc99bf;
+}
+
+#erro {
+    color: rgb(255, 77, 122);
+    font-weight: bold;
+}
+
+#resultado {
+    margin-top: 20px;
+}

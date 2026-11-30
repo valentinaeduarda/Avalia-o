@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Pedidos</title>
+    <link rel="stylesheet" href="estilo.css"> 
+</head>
+<body>
+
+    <main class="cartao">
+        <h1>Gerador de Pedidos</h1>
+        <p>Preencha os dados para gerar seu pedido.</p>
+        <link rel="stylesheet" href="style.css">
+
+        <form id="form-pedido">
+
+            <label for="cliente">Nome do cliente</label>
+            <input type="text" id="cliente" placeholder="Digite seu nome">
+
+            <label for="cpf">CPF</label>
+            <input type="text" id="cpf" placeholder="000.000.000-00">
+
+            <label for="produto">Produto</label>
+            <input type="text" id="produto" placeholder="Nome do produto">
+
+            <label for="preco">Preço</label>
+            <input type="text" id="preco" placeholder="R$ 34,99">
+
+            <label for="quantidade">Quantidade</label>
+            <input type="number" id="quantidade" placeholder="Digite a quantidade">
+
+            <button type="submit" id="btn-gerar">Gerar pedido</button>
+
+        </form>
+
+        <p id="erro"></p>
+
+        <section id="resultado"></section>
+    </main>
+
+    <script src="index.js"></script> 
+</body>
+</html>
